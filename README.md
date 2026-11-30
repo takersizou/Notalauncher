@@ -8,4 +8,4 @@ Loading and Running .exe Software on Linux Using Proton Without Steam (Non-Steam
 
 Preview
 
-<video controls src="assets/video.mp4">
+https://github.com/user-attachments/assets/37661a04-15da-441d-8a38-56e69c094fb0
