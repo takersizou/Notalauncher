@@ -5,3 +5,7 @@
 # Notalauncher
 
 Loading and Running .exe Software on Linux Using Proton Without Steam (Non-Steam)
+
+Preview
+
+<video controls src="assets/video.mp4">
